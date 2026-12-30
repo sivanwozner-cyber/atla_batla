@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { Menu } from "lucide-react";
+import { FaSpotify } from "react-icons/fa6";
 import {
   Sheet,
   SheetContent,
@@ -20,7 +21,8 @@ const NAV = [
 
 // הדר sticky (PRD §4) — wordmark משמאל, ניווט עוגנים מימין, כפתור Booking בולט,
 // ובמובייל תפריט Sheet (shadcn/Base UI).
-export function SiteHeader() {
+// spotifyHref מגיע מ-content.socials (נערך ב-/admin/site); בלי קישור הכפתור לא מוצג.
+export function SiteHeader({ spotifyHref }: { spotifyHref?: string }) {
   const [open, setOpen] = useState(false);
 
   return (
@@ -44,8 +46,8 @@ export function SiteHeader() {
           />
         </a>
 
-        <div className="flex items-center gap-4 sm:gap-6">
-          <nav className="hidden items-center gap-6 sm:flex">
+        <div className="flex items-center gap-2.5 sm:gap-4">
+          <nav className="hidden items-center gap-6 sm:mr-2 sm:flex">
             {NAV.map((n) => (
               <a
                 key={n.href}
@@ -56,6 +58,20 @@ export function SiteHeader() {
               </a>
             ))}
           </nav>
+
+          {/* Spotify — ירוק מותג; במובייל אייקון בלבד, מ-sm גם טקסט */}
+          {spotifyHref && (
+            <a
+              href={spotifyHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Listen on Spotify"
+              className="flex h-9 min-w-9 items-center justify-center gap-2 rounded-lg bg-[#1ed760] text-sm font-bold uppercase tracking-wide text-black transition-colors hover:bg-[#3be477] sm:px-4"
+            >
+              <FaSpotify className="size-5" aria-hidden />
+              <span className="hidden sm:inline">Spotify</span>
+            </a>
+          )}
 
           {/* כפתור Booking בולט — גלוי גם במובייל, לצד תפריט ה-Sheet */}
           <a
@@ -104,6 +120,18 @@ export function SiteHeader() {
                       {n.label}
                     </a>
                   ))}
+                  {spotifyHref && (
+                    <a
+                      href={spotifyHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() => setOpen(false)}
+                      className="flex items-center gap-3 rounded-lg px-4 py-3 text-lg font-bold uppercase tracking-wide text-[#1ed760] transition-colors hover:bg-white/5"
+                    >
+                      <FaSpotify className="size-6" aria-hidden />
+                      Spotify
+                    </a>
+                  )}
                 </nav>
               </SheetContent>
             </Sheet>

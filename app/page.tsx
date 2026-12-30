@@ -16,7 +16,9 @@ export default async function Home() {
   return (
     <>
       <ImageBackdrop />
-      <SiteHeader />
+      <SiteHeader
+        spotifyHref={content.socials.find((s) => s.label === "Spotify")?.href}
+      />
       <main className="flex flex-1 flex-col">
         {/* החלק העליון — ללא נגיעה */}
         <Hero hero={content.hero} />
