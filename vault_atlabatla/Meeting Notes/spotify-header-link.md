@@ -13,3 +13,9 @@
 - **Decisions:** ירוק המותג של Spotify ולא זהב, כדי להבדיל מ-Booking.
 - **Notes / Caveats:** Tailwind מדלג על קבצים ב-`.gitignore`, ולכן מחלקות חדשות (כמו `bg-[#1ed760]`) לא נוצרות בעמודי `app/draft/` ונראות שם שבורות עד הקידום. הסריקה נעשתה בגישה ישירה לעמודים הציבוריים ולא ב-Bright Data. באוסף Suomisaundi Saved My Life Vol. 1 אין טראק של הלהקה.
 - **Related:** [[music-eps-content-update]], [[draft-sandbox-environment]], [[social-media-contact-links]]
+
+### 2026-12-30 — קרדיט בפוטר: Sisu underground [shipped]
+- **What was done:** בשורה התחתונה של `components/SiteFooter.tsx`, "Negev underground" הוחלף ב-"Sisu underground" לבקשת המשתמשת.
+- **Decisions:** רק הפוטר השתנה; "Negev" בשורה שמעל הלוגו ב-Hero נשאר.
+- **Notes / Caveats:** השנה בפוטר נקבעת בזמן build, ולכן מתחלפת רק בדיפלוי הבא.
+- **Related:** [[music-eps-content-update]], [[draft-sandbox-environment]]

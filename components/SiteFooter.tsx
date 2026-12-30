@@ -44,7 +44,7 @@ export function SiteFooter({ socials }: { socials: SiteContent["socials"] }) {
           })}
         </div>
         <p className="text-center text-xs text-cream/40">
-          © {new Date().getFullYear()} Atla Batla · Negev underground · Random
+          © {new Date().getFullYear()} Atla Batla · Sisu underground · Random
           Records
         </p>
       </div>
