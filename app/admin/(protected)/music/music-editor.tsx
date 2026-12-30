@@ -15,10 +15,11 @@ import {
 } from "@/app/admin/_components/ui";
 
 // שורה פנימית: כמו EP אבל עם הטראקים כטקסט (שורה לכל טראק) לעריכה נוחה.
-type Row = { id: string; title: string; albumId: string; href: string; tracksText: string };
+type Row = { id: string; title: string; albumId: string; href: string; tracksText: string; cover?: string };
 
 function toRow(ep: EP): Row {
   return {
+    cover: ep.cover,
     id: ep.id,
     title: ep.title,
     albumId: ep.albumId,
@@ -46,6 +47,7 @@ export function MusicEditor({ intro, eps }: { intro: string; eps: EP[] }) {
   }
 
   const epsPayload = rows.map((r) => ({
+    cover: r.cover,
     id: r.id,
     title: r.title,
     albumId: r.albumId,

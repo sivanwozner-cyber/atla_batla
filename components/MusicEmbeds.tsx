@@ -1,5 +1,6 @@
 // PRD §4.3 — EPs ב-Bandcamp (Random Records). התוכן נטען מה-store (נערך ב-/admin/music).
 // שמות הטראקים נשמרים בדיוק כפי שהם, כולל שגיאות כתיב מכוונות — אסור "לתקן".
+import Image from "next/image";
 import { Reveal } from "@/components/Reveal";
 import { cn } from "@/lib/utils";
 import { FaBandcamp } from "react-icons/fa6";
@@ -19,8 +20,8 @@ export function MusicEmbeds({ music }: { music: SiteContent["music"] }) {
 
         <div className="mt-8 grid gap-6 sm:grid-cols-2">
           {music.eps.map((ep, i) => (
-            <Reveal key={ep.id} delay={i * 0.08}>
-              <div className="rounded-2xl border border-white/10 bg-card p-4">
+            <Reveal key={ep.id} delay={i * 0.08} className="@container">
+              <div className="flex flex-col rounded-2xl border border-white/10 bg-card p-4">
                 <iframe
                   title={`${ep.title} — Atla Batla on Bandcamp`}
                   className={cn(
@@ -32,16 +33,30 @@ export function MusicEmbeds({ music }: { music: SiteContent["music"] }) {
                   seamless
                   loading="lazy"
                 />
-                <div className="mt-4 flex items-center justify-between">
-                  <h3 className="font-display text-xl">{ep.title}</h3>
-                  <a
-                    href={ep.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-sm font-bold text-cyan transition-colors hover:text-gold"
-                  >
-                    <FaBandcamp /> Bandcamp
-                  </a>
+                {/* הנגן של Bandcamp מסתיר את העטיפה כשהוא צר מ-400px (כרטיס של 434px).
+                    מתחת לסף השורה עולה מעל הנגן ומציגה את העטיפה בעצמה. */}
+                <div className="order-first mb-4 flex items-center gap-4 @min-[434px]:order-none @min-[434px]:mt-4 @min-[434px]:mb-0">
+                  {ep.cover && (
+                    <Image
+                      src={ep.cover}
+                      alt={`${ep.title} cover`}
+                      width={112}
+                      height={112}
+                      unoptimized
+                      className="size-28 shrink-0 rounded-xl @min-[434px]:hidden"
+                    />
+                  )}
+                  <div className="flex min-w-0 flex-1 flex-col items-start gap-2 @min-[434px]:flex-row @min-[434px]:items-center @min-[434px]:justify-between">
+                    <h3 className="font-display text-xl">{ep.title}</h3>
+                    <a
+                      href={ep.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 text-sm font-bold text-cyan transition-colors hover:text-gold"
+                    >
+                      <FaBandcamp /> Bandcamp
+                    </a>
+                  </div>
                 </div>
                 {ep.tracks.length > 0 && (
                 <ol className="mt-3 space-y-1 text-sm text-cream/60">

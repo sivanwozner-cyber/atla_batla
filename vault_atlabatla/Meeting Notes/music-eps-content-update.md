@@ -33,3 +33,9 @@
 - **Decisions:** טראק בודד מזוהה ב-MusicEmbeds לפי /track/ ב-href, ואז albumId הוא track ID; בלי שדה חדש, כי שמירה באדמין מפילה שדות לא מוכרים. נגן נמוך (120px) לטראק בודד. הסדר מהחדש לישן, כולל היפוך סדר ה-EPs. המספר הוסר מ-music.intro כדי שלא יתיישן.
 - **Notes / Caveats:** האתר מציג תאריך אחד להופעה, ולכן מופיע 26.3 בלבד. עדכון ההופעות האוטומטי מיומן Google מתועד רק ב-branch claude/focused-ptolemy-40t51d.
 - **Related:** [[spotify-header-link]], [[draft-sandbox-environment]]
+
+### 2026-12-30 — פלייר, כרטיס קופץ ועטיפות בנייד [shipped]
+- **What was done:** (1) שדה `flyer` להופעה (תמונה ב-`public/flyers/`), מוצג ברוחב מלא בכרטיס ב-Upcoming Shows. (2) מקטע ההופעות עבר מתחת ל-Music, ומעל Music נוסף `NextShowTeaser`: כרטיס קומפקטי של ההופעה הקרובה שקופץ ל-#shows. (3) שדה `cover` לכל EP/טראק: הנגן של Bandcamp מסתיר עטיפה מתחת ל-400px, ולכן בכרטיס צר מ-434px (container query) האתר מציג אותה בעצמו.
+- **Decisions:** `flyer` ו-`cover` נשמרים ב-`saveShowsAction`/`saveMusicAction` אבל אין להם שדה בטופס האדמין; עריכה ישירות ב-`data/site-content.json`. שחרור חדש בלי `cover` יוצג בנייד בלי עטיפה.
+- **Notes / Caveats:** כתובת העטיפה: ה-og:image בעמוד ה-Bandcamp, עם סיומת `_2.jpg` (350px).
+- **Related:** [[spotify-header-link]], [[draft-sandbox-environment]]

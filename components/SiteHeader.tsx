@@ -14,8 +14,8 @@ import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const NAV = [
-  { href: "#shows", label: "Shows" },
   { href: "#music", label: "Music" },
+  { href: "#shows", label: "Shows" },
   { href: "#about", label: "About" },
 ];
 

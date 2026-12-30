@@ -11,6 +11,7 @@ export interface ShowEvent {
   venue: string;
   city: string;
   ticketUrl?: string;
+  flyer?: string; // נתיב תמונה מתוך public/, למשל /flyers/x.jpg
   setType: SetType;
 }
 
@@ -19,6 +20,7 @@ export interface EP {
   title: string;
   href: string;
   albumId: string;
+  cover?: string; // כתובת העטיפה ב-Bandcamp; מוצגת כשהנגן צר ומסתיר אותה
   tracks: string[];
 }
 

@@ -11,7 +11,8 @@
       "date": "2027-03-26",
       "venue": "Back2Mad — Purim Festival (24 Hours)",
       "city": "Israel",
-      "setType": "Live"
+      "setType": "Live",
+      "flyer": "/flyers/back2mad-purim-2027.jpg"
     }
   ],
   "music": {
@@ -22,6 +23,7 @@
         "title": "Drugi Boogie",
         "href": "https://randomrecords.bandcamp.com/track/drugi-boogie",
         "albumId": "2489422403",
+        "cover": "https://f4.bcbits.com/img/a1745749282_2.jpg",
         "tracks": []
       },
       {
@@ -29,6 +31,7 @@
         "title": "Scrumbled Brains",
         "href": "https://zerarecords.bandcamp.com/track/scrumbled-brains",
         "albumId": "1888496598",
+        "cover": "https://f4.bcbits.com/img/a2378837122_2.jpg",
         "tracks": []
       },
       {
@@ -36,6 +39,7 @@
         "title": "Datura Smashed Face",
         "href": "https://atlabatla.bandcamp.com/track/datura-smashed-face",
         "albumId": "1019892986",
+        "cover": "https://f4.bcbits.com/img/a1095400794_2.jpg",
         "tracks": []
       },
       {
@@ -43,6 +47,7 @@
         "title": "Yömäülëdët",
         "href": "https://atlabatla.bandcamp.com/track/atla-batla-y-m-l-d-t",
         "albumId": "2671881171",
+        "cover": "https://f4.bcbits.com/img/a3611472729_2.jpg",
         "tracks": []
       },
       {
@@ -50,6 +55,7 @@
         "title": "Exile (Slayer Tribute)",
         "href": "https://atlabatla.bandcamp.com/track/exile-slayer-tribute",
         "albumId": "3868310901",
+        "cover": "https://f4.bcbits.com/img/a2669132899_2.jpg",
         "tracks": []
       },
       {
@@ -57,6 +63,7 @@
         "title": "Oriental Warp",
         "href": "https://atlabatla.bandcamp.com/track/oriental-warp",
         "albumId": "3331405204",
+        "cover": "https://f4.bcbits.com/img/a0363190425_2.jpg",
         "tracks": []
       },
       {
@@ -64,6 +71,7 @@
         "title": "Starlight Distortion — Sattel Battle Vs. Atla Batla",
         "href": "https://zerarecords.bandcamp.com/album/sattel-battle-vs-atla-batla-starlight-distortion",
         "albumId": "442056697",
+        "cover": "https://f4.bcbits.com/img/a2366234255_2.jpg",
         "tracks": [
           "Temporary Enlightment",
           "Acid Ducks",
@@ -76,6 +84,7 @@
         "title": "Funk Them All",
         "href": "https://randomrecords.bandcamp.com/album/funk-them-all",
         "albumId": "3936240832",
+        "cover": "https://f4.bcbits.com/img/a2404589313_2.jpg",
         "tracks": [
           "Slappy Nights",
           "Angelic Camels",
@@ -88,6 +97,7 @@
         "title": "Smoke This EP",
         "href": "https://randomrecords.bandcamp.com/album/smoke-this-ep",
         "albumId": "2666857562",
+        "cover": "https://f4.bcbits.com/img/a3547028096_2.jpg",
         "tracks": [
           "Tripi Tipi",
           "Bethoven's Virusss",

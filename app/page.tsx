@@ -4,7 +4,7 @@ import { getContent } from "@/lib/content";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Hero } from "@/components/Hero";
 import { ImageBackdrop } from "@/components/ImageBackdrop";
-import { UpcomingShows } from "@/components/UpcomingShows";
+import { NextShowTeaser, UpcomingShows } from "@/components/UpcomingShows";
 import { MusicEmbeds } from "@/components/MusicEmbeds";
 import { About } from "@/components/About";
 import { Booking } from "@/components/Booking";
@@ -29,8 +29,9 @@ export default async function Home() {
           <div className="pb-seam" aria-hidden />
 
           <div className="flex-1">
-            <UpcomingShows shows={content.shows} />
+            <NextShowTeaser shows={content.shows} />
             <MusicEmbeds music={content.music} />
+            <UpcomingShows shows={content.shows} />
             <About about={content.about} />
             <Booking booking={content.booking} />
           </div>

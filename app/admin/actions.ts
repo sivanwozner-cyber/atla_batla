@@ -160,6 +160,8 @@ export async function saveShowsAction(
       ? (item.setType as SetType)
       : "Live";
     const ticketUrl = String(item.ticketUrl ?? "").trim();
+    // אין לו שדה בטופס — נשמר כמו שהוא; רק נתיב מקומי, אחרת next/image קורס
+    const flyer = String(item.flyer ?? "").trim();
     shows.push({
       id: String(item.id ?? "").trim() || randomUUID(),
       date,
@@ -167,6 +169,7 @@ export async function saveShowsAction(
       city,
       setType,
       ...(ticketUrl ? { ticketUrl } : {}),
+      ...(/^\/[^/]/.test(flyer) ? { flyer } : {}),
     });
   }
 
@@ -202,11 +205,13 @@ export async function saveMusicAction(
     const tracks = Array.isArray(item.tracks)
       ? item.tracks.map((t) => String(t)).filter((t) => t.trim() !== "")
       : [];
+    const cover = String(item.cover ?? "").trim(); // אין לו שדה בטופס — נשמר
     eps.push({
       id: String(item.id ?? "").trim() || randomUUID(),
       title,
       href: String(item.href ?? "").trim(),
       albumId,
+      ...(cover.startsWith("https://") ? { cover } : {}),
       tracks,
     });
   }
