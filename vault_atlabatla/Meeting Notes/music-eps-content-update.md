@@ -39,3 +39,9 @@
 - **Decisions:** `flyer` ו-`cover` נשמרים ב-`saveShowsAction`/`saveMusicAction` אבל אין להם שדה בטופס האדמין; עריכה ישירות ב-`data/site-content.json`. שחרור חדש בלי `cover` יוצג בנייד בלי עטיפה.
 - **Notes / Caveats:** כתובת העטיפה: ה-og:image בעמוד ה-Bandcamp, עם סיומת `_2.jpg` (350px).
 - **Related:** [[spotify-header-link]], [[draft-sandbox-environment]]
+
+### 2026-12-30 — EPs למעלה, סינגלים מתחת [shipped]
+- **What was done:** `MusicEmbeds` ממיין בעצמו: קודם EPs, אחריהם סינגלים (`/track/` ב-href). בתוך כל קבוצה נשמר הסדר מ-`music.eps`.
+- **Decisions:** המיון בקומפוננטה ולא בתוכן, כך ששחרור חדש נכנס לקבוצה הנכונה לבד. כשמספר ה-EPs אי-זוגי, האחרון נפרש על 2 שורות (טאבלט) או 3 (מחשב), והסינגלים ממלאים את הטור לידו.
+- **Notes / Caveats:** Drugi Boogie ו-Scrumbled Brains יצאו באוספי לייבלים, אבל מוטמעים כטראק בודד ולכן נחשבים סינגלים.
+- **Related:** [[spotify-header-link]], [[draft-sandbox-environment]]

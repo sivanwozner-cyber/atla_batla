@@ -11,6 +11,12 @@ import type { SiteContent } from "@/lib/content";
 const isSingle = (href: string) => href.includes("/track/");
 
 export function MusicEmbeds({ music }: { music: SiteContent["music"] }) {
+  // EPs למעלה, סינגלים מתחת; בתוך כל קבוצה נשמר הסדר מהתוכן
+  const albums = music.eps.filter((ep) => !isSingle(ep.href));
+  const singles = music.eps.filter((ep) => isSingle(ep.href));
+  // מספר אי-זוגי של EPs: האחרון נפרש על כמה שורות, והסינגלים ממלאים את הטור לידו
+  const spanIndex = albums.length % 2 === 1 ? albums.length - 1 : -1;
+
   return (
     <section id="music" className="scroll-mt-14 px-6 py-20">
       <div className="mx-auto max-w-4xl">
@@ -19,8 +25,12 @@ export function MusicEmbeds({ music }: { music: SiteContent["music"] }) {
         </Reveal>
 
         <div className="mt-8 grid gap-6 sm:grid-cols-2">
-          {music.eps.map((ep, i) => (
-            <Reveal key={ep.id} delay={i * 0.08} className="@container">
+          {[...albums, ...singles].map((ep, i) => (
+            <Reveal key={ep.id} delay={i * 0.08} className={cn(
+                "@container",
+                i === spanIndex && "sm:row-span-2 lg:row-span-3"
+              )}
+            >
               <div className="flex flex-col rounded-2xl border border-white/10 bg-card p-4">
                 <iframe
                   title={`${ep.title} — Atla Batla on Bandcamp`}
