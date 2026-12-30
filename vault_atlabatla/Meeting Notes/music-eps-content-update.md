@@ -4,7 +4,9 @@
 תהליך לעדכון מקטע ה-Music (`data/site-content.json` → `music.eps`, נערך גם דרך `/admin/music`) כשיוצא שחרור חדש. איתור השחרור נעשה בפועל דרך scraping (Bright Data connector: `scrape_as_markdown`/`scrape_as_html`/`search_engine`) על Bandcamp/Facebook/Instagram — לא הייתה לינק ישיר מהמשתמשת. תוצאת ה-scrape מוזרקת לטיוטה (`app/draft/`) לפי מדיניות draft-first; קידום בפועל ל-`data/site-content.json` (ומשם לורסל) קורה רק בהוראה מפורשת.
 
 ## Open Questions
-- none
+- הרמיקס ל-Jungle Bamba (20.11.2026) נמצא רק ב-Apple Music, ולכן לא מוצג באתר.
+- האלבום The New Wave of Old School Sound (Random Records) בדרך, בלי תאריך.
+- מיקום מדויק להופעת פורים 2027 לא ידוע; באתר כתוב Israel.
 
 ## Session Log
 
@@ -25,3 +27,9 @@
 - **Decisions:** קומיט/פוש נעשו ידנית ע"י Claude (לא הסתמכתי על "auto-commit חיצוני" שלא אותר כרץ בפועל בסשן הזה) — כדי לממש בפועל את "לדחוף לורסל" שהמשתמשת ביקשה. הצטרפו לקומיט רק הקבצים הרלוונטיים למשימה (EP + hydration fix + עדכוני vault); שינויים לא-קשורים שכבר היו ב-working tree לפני הסשן (`examples/` שנמחק/נוסף, `vault_atlabatla/.obsidian/*`) הושארו בחוץ במכוון.
 - **Notes / Caveats:** none.
 - **Related:** [[music-eps-content-update]], [[draft-sandbox-environment]]
+
+### 2026-12-30 — שישה טראקים חדשים + הופעת פורים [shipped]
+- **What was done:** נוספו ל-music.eps שישה טראקים (Drugi Boogie, Scrumbled Brains, Datura Smashed Face, Yömäülëdët, Exile, Oriental Warp), אחרי אימות ה-ID מול Bandcamp. ההופעה Back2Mad מ-12.9.2026 הוחלפה ב-Back2Mad Purim Festival, 26-27.3.2027, לפי פלייר ב-next shows/.
+- **Decisions:** טראק בודד מזוהה ב-MusicEmbeds לפי /track/ ב-href, ואז albumId הוא track ID; בלי שדה חדש, כי שמירה באדמין מפילה שדות לא מוכרים. נגן נמוך (120px) לטראק בודד. הסדר מהחדש לישן, כולל היפוך סדר ה-EPs. המספר הוסר מ-music.intro כדי שלא יתיישן.
+- **Notes / Caveats:** האתר מציג תאריך אחד להופעה, ולכן מופיע 26.3 בלבד. עדכון ההופעות האוטומטי מיומן Google מתועד רק ב-branch claude/focused-ptolemy-40t51d.
+- **Related:** [[spotify-header-link]], [[draft-sandbox-environment]]

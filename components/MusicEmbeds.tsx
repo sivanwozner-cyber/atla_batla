@@ -1,8 +1,13 @@
 // PRD §4.3 — EPs ב-Bandcamp (Random Records). התוכן נטען מה-store (נערך ב-/admin/music).
 // שמות הטראקים נשמרים בדיוק כפי שהם, כולל שגיאות כתיב מכוונות — אסור "לתקן".
 import { Reveal } from "@/components/Reveal";
+import { cn } from "@/lib/utils";
 import { FaBandcamp } from "react-icons/fa6";
 import type { SiteContent } from "@/lib/content";
+
+// טראק בודד מזוהה לפי /track/ בקישור, ואז albumId הוא ה-track ID של Bandcamp.
+// נגזר מה-href ולא משדה חדש, כי שמירה ב-/admin/music מפילה שדות לא מוכרים.
+const isSingle = (href: string) => href.includes("/track/");
 
 export function MusicEmbeds({ music }: { music: SiteContent["music"] }) {
   return (
@@ -18,8 +23,12 @@ export function MusicEmbeds({ music }: { music: SiteContent["music"] }) {
               <div className="rounded-2xl border border-white/10 bg-card p-4">
                 <iframe
                   title={`${ep.title} — Atla Batla on Bandcamp`}
-                  className="aspect-square w-full rounded-xl border-0"
-                  src={`https://bandcamp.com/EmbeddedPlayer/album=${ep.albumId}/size=large/bgcol=181a1f/linkcol=e0a343/artwork=small/transparent=true/`}
+                  className={cn(
+                    "w-full rounded-xl border-0",
+                    !isSingle(ep.href) && "aspect-square"
+                  )}
+                  style={isSingle(ep.href) ? { height: 120 } : undefined}
+                  src={`https://bandcamp.com/EmbeddedPlayer/${isSingle(ep.href) ? "track" : "album"}=${ep.albumId}/size=large/bgcol=181a1f/linkcol=e0a343/${isSingle(ep.href) ? "tracklist=false/" : ""}artwork=small/transparent=true/`}
                   seamless
                   loading="lazy"
                 />
@@ -34,6 +43,7 @@ export function MusicEmbeds({ music }: { music: SiteContent["music"] }) {
                     <FaBandcamp /> Bandcamp
                   </a>
                 </div>
+                {ep.tracks.length > 0 && (
                 <ol className="mt-3 space-y-1 text-sm text-cream/60">
                   {ep.tracks.map((track, t) => (
                     <li key={track} className="flex gap-2">
@@ -44,6 +54,7 @@ export function MusicEmbeds({ music }: { music: SiteContent["music"] }) {
                     </li>
                   ))}
                 </ol>
+                )}
               </div>
             </Reveal>
           ))}

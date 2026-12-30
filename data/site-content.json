@@ -7,25 +7,68 @@
   },
   "shows": [
     {
-      "id": "back2mad-2026-09",
-      "date": "2026-09-12",
-      "venue": "Back2Mad — Time To SuomiSaundi",
+      "id": "back2mad-purim-2027-03",
+      "date": "2027-03-26",
+      "venue": "Back2Mad — Purim Festival (24 Hours)",
       "city": "Israel",
       "setType": "Live"
     }
   ],
   "music": {
-    "intro": "שלושה שחרורים ב-Bandcamp. שמות הטראקים נשמרים בדיוק כפי שהם — כולל שגיאות כתיב מכוונות.",
+    "intro": "שחרורים ב-Bandcamp. שמות הטראקים נשמרים בדיוק כפי שהם — כולל שגיאות כתיב מכוונות.",
     "eps": [
       {
-        "id": "smoke-this-ep",
-        "title": "Smoke This EP",
-        "href": "https://randomrecords.bandcamp.com/album/smoke-this-ep",
-        "albumId": "2666857562",
+        "id": "drugi-boogie",
+        "title": "Drugi Boogie",
+        "href": "https://randomrecords.bandcamp.com/track/drugi-boogie",
+        "albumId": "2489422403",
+        "tracks": []
+      },
+      {
+        "id": "scrumbled-brains",
+        "title": "Scrumbled Brains",
+        "href": "https://zerarecords.bandcamp.com/track/scrumbled-brains",
+        "albumId": "1888496598",
+        "tracks": []
+      },
+      {
+        "id": "datura-smashed-face",
+        "title": "Datura Smashed Face",
+        "href": "https://atlabatla.bandcamp.com/track/datura-smashed-face",
+        "albumId": "1019892986",
+        "tracks": []
+      },
+      {
+        "id": "yomaeuledet",
+        "title": "Yömäülëdët",
+        "href": "https://atlabatla.bandcamp.com/track/atla-batla-y-m-l-d-t",
+        "albumId": "2671881171",
+        "tracks": []
+      },
+      {
+        "id": "exile-slayer-tribute",
+        "title": "Exile (Slayer Tribute)",
+        "href": "https://atlabatla.bandcamp.com/track/exile-slayer-tribute",
+        "albumId": "3868310901",
+        "tracks": []
+      },
+      {
+        "id": "oriental-warp",
+        "title": "Oriental Warp",
+        "href": "https://atlabatla.bandcamp.com/track/oriental-warp",
+        "albumId": "3331405204",
+        "tracks": []
+      },
+      {
+        "id": "starlight-distortion",
+        "title": "Starlight Distortion — Sattel Battle Vs. Atla Batla",
+        "href": "https://zerarecords.bandcamp.com/album/sattel-battle-vs-atla-batla-starlight-distortion",
+        "albumId": "442056697",
         "tracks": [
-          "Tripi Tipi",
-          "Bethoven's Virusss",
-          "Smoke This"
+          "Temporary Enlightment",
+          "Acid Ducks",
+          "Starlight Distortion",
+          "Negev Chemicals"
         ]
       },
       {
@@ -41,15 +84,14 @@
         ]
       },
       {
-        "id": "starlight-distortion",
-        "title": "Starlight Distortion — Sattel Battle Vs. Atla Batla",
-        "href": "https://zerarecords.bandcamp.com/album/sattel-battle-vs-atla-batla-starlight-distortion",
-        "albumId": "442056697",
+        "id": "smoke-this-ep",
+        "title": "Smoke This EP",
+        "href": "https://randomrecords.bandcamp.com/album/smoke-this-ep",
+        "albumId": "2666857562",
         "tracks": [
-          "Temporary Enlightment",
-          "Acid Ducks",
-          "Starlight Distortion",
-          "Negev Chemicals"
+          "Tripi Tipi",
+          "Bethoven's Virusss",
+          "Smoke This"
         ]
       }
     ]

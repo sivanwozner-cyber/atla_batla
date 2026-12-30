@@ -4,8 +4,6 @@
 כפתור Spotify ירוק בהדר (`components/SiteHeader.tsx`), בנוסף לאייקון בפוטר. במובייל מוצג אייקון בלבד, ובתפריט ה-Sheet יש גם שורה מלאה. הכתובת מגיעה מ-`content.socials` (נערכת ב-`/admin/site`) דרך ה-prop `spotifyHref`; בלי קישור הכפתור לא מוצג.
 
 ## Open Questions
-- הופעה חדשה ממתינה להחלטה: Back2Mad Purim Festival, 26-27.3.2027 (לפי הפלייר ב-`next shows/`, Atla Batla בליינאפ). לא נמצא לה אימות ברשת.
-- שחרורים שעדיין לא באתר: חמישה שמתועדים ב-branch `claude/focused-ptolemy-40t51d`, ועוד שניים שנמצאו בסשן הזה (ראו למטה). קבצי הטיוטה שלהם מהענן לא קיימים מקומית.
 - חשבון Bright Data לא פעיל; צריך לבדוק חיוב ב-brightdata.com/cp/billing.
 
 ## Session Log
