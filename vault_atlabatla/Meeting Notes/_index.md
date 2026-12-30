@@ -13,3 +13,4 @@
 - [[vercel-deploy-health]] — מעקב בריאות דיפלוי; תיעד שרשרת ארוכה של deployments כושלים (build error ב-MovingObjects) שתוקנה ב-2026-07-04
 - [[about-video-embed]] — הטמעת סרטון YouTube (Shorts) כאייפריים בסקשן About + שדה ניהול חדש — קודם לפרודקשן ב-2026-07-04
 - [[music-eps-content-update]] — איתור EP חדש (Starlight Distortion, Zera Records) דרך Bright Data, תיקון hydration ב-MusicEmbeds, קודם לפרודקשן ב-2026-07-05
+- [[auto-updating-shows]] — הופעות אוטומטיות מיומן Google (iCal) + רענון שעתי שמעלים הופעות שעברו — בטיוטה `app/draft/music-and-shows/`

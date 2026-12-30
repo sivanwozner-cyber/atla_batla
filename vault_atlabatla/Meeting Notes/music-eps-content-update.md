@@ -4,7 +4,8 @@
 תהליך לעדכון מקטע ה-Music (`data/site-content.json` → `music.eps`, נערך גם דרך `/admin/music`) כשיוצא שחרור חדש. איתור השחרור נעשה בפועל דרך scraping (Bright Data connector: `scrape_as_markdown`/`scrape_as_html`/`search_engine`) על Bandcamp/Facebook/Instagram — לא הייתה לינק ישיר מהמשתמשת. תוצאת ה-scrape מוזרקת לטיוטה (`app/draft/`) לפי מדיניות draft-first; קידום בפועל ל-`data/site-content.json` (ומשם לורסל) קורה רק בהוראה מפורשת.
 
 ## Open Questions
-- none
+- 4 סינגלים (אוג'-ספט' 2026) מוכנים בטיוטה `app/draft/music-and-shows/` וממתינים ל"לדחוף לורסל". הטיוטה gitignored ונמצאת רק בקונטיינר של הסשן; אם נעלמה, הפרטים לשחזור ברשומה מ-2026-12-30.
+- `music.intro` לא מוצג באתר (רק באדמין), והנוסח "שלושה שחרורים" יתיישן אחרי הקידום.
 
 ## Session Log
 
@@ -25,3 +26,9 @@
 - **Decisions:** קומיט/פוש נעשו ידנית ע"י Claude (לא הסתמכתי על "auto-commit חיצוני" שלא אותר כרץ בפועל בסשן הזה) — כדי לממש בפועל את "לדחוף לורסל" שהמשתמשת ביקשה. הצטרפו לקומיט רק הקבצים הרלוונטיים למשימה (EP + hydration fix + עדכוני vault); שינויים לא-קשורים שכבר היו ב-working tree לפני הסשן (`examples/` שנמחק/נוסף, `vault_atlabatla/.obsidian/*`) הושארו בחוץ במכוון.
 - **Notes / Caveats:** none.
 - **Related:** [[music-eps-content-update]], [[draft-sandbox-environment]]
+
+### 2026-12-30 — 4 סינגלים חדשים בטיוטה [wip]
+- **What was done:** נמצאו ב-`atlabatla.bandcamp.com` ארבעה סינגלים שיצאו אחרי Starlight Distortion (track ID לאמבד בסוגריים): Datura Smashed Face, 27.9.2026 (`1019892986`, `/track/datura-smashed-face`); Yömäülëdët, 10.9.2026 (`2671881171`, `/track/atla-batla-y-m-l-d-t`); Exile (Slayer Tribute), 8.9.2026 (`3868310901`, `/track/exile-slayer-tribute`); Oriental Warp, 29.8.2026 (`3331405204`, `/track/oriental-warp`). הטיוטה כוללת `new-releases.json` ו-`MusicEmbeds.tsx` (מסומן `@promote-to`).
+- **Decisions:** (1) הנגן מזהה סינגל לפי `/track/` ב-`href` ואז `albumId` משמש כ-track ID, בלי שדה חדש במודל, כי `saveMusicAction` בונה מחדש כל EP ומפיל שדות לא מוכרים. (2) סדר התצוגה בטיוטה: החדש ראשון. (3) `tracks: []` לסינגלים, והרשימה מוסתרת כשהיא ריקה.
+- **Notes / Caveats:** Lyrical Flow ו-Once Upone A Time In The Negev (ספטמבר 2025) עדיין לא באתר, כהחלטה קודמת. Spotify, YouTube, SoundCloud ועמודי הלייבלים לא נבדקו (חסומים ברשת הסשן); iTunes מציג את Oriental Warp ו-Datura Smashed Face.
+- **Related:** [[auto-updating-shows]], [[draft-sandbox-environment]]
